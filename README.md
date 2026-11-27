@@ -1,12 +1,11 @@
-# HI THERE I'M MAX! 👋
+# HI, I'M MAX! 👋
 
 **Software Developer**
 
-I love creating something useful and cool. And sometimes I feel like I'm a perfectionist and try to do everything perfectly. Maybe...
+I love creating and building something new.
 
-- **Maxus** — A platform for generating YouTube content Thumbnails based on AI image.
 - I work with AI and integrate new technologies to automate routine tasks.
-- I'm learning data structures and practicing with **Python and Java**
+- I'm learning data structures and practicing with **Angular, Java, C#, Node.js**
 
 ### **STACK & TOOLS**
 
